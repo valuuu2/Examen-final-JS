@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulador de Compras - Flashing</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <h1>Tienda Flashing</h1>
+  <p>Calculá el valor de tu compra en cuotas</p>
+
+  <section id="productos"></section>
+
+  <div id="resultado"></div>
+  <button id="verUltimaCompra">Ver última compra</button>
+  <div id="ultimaCompra"></div>
+
+  <section id="reseña" class="tarjeta">
+    <h2>Contanos tu opinión</h2>
+    <textarea id="textoReseña" rows="4" placeholder="Dejanos tu reseña de compra"></textarea>
+    <br />
+    <button id="enviarReseña">Enviar</button>
+
+    <div id="mostrarReseña"></div>
+  </section>
+
+  <script src="compra.js"></script>
+</body>
+</html>

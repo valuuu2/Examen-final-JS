@@ -1,0 +1,11 @@
+[
+  { "nombre": "Pulsera Face", "precio": 1500 },
+  { "nombre": "Pulsera Ojo turco", "precio": 1800 },
+  { "nombre": "Pulsera Floreada", "precio": 2000 },
+  { "nombre": "Pulsera Amistad", "precio": 2500 },
+  { "nombre": "Strap phone SWAG", "precio": 2500 },
+  { "nombre": "Strap phone ICONIC", "precio": 3000 },
+  { "nombre": "Strap phone LOOK", "precio": 2500 },
+  { "nombre": "Strap phone TURCO", "precio": 2500 },
+  { "nombre": "Strap phone FACE", "precio": 2500 }
+]

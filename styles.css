@@ -1,0 +1,73 @@
+body {
+  font-family: 'Courier New', Courier, monospace;
+  padding: 20px;
+  background-color: rgb(204, 149, 255);
+}
+
+h1{
+  background-color: white;
+  color: rgb(102, 0, 153);
+  padding: 15px 25px;
+  text-align: center;
+  border-radius: 25px 25px 10px 10px;
+  box-shadow: 2px 2px 6px rgba(186, 36, 255, 0.4);
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.producto {
+  border: 1px solid #ffffff;
+  padding: 15px;
+  width: 280px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(186, 36, 255, 0.842);
+  text-align: center;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #eee;
+}
+
+#resultado, #ultimaCompra {
+  margin-top: 30px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+  margin-top: 30px;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  font-family: 'Courier New', Courier, monospace;
+  resize: none;
+}
